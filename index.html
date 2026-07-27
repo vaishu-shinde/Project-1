@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rokdeshwar Vehicle Rental Service — Pangra Shinde</title>
+<meta name="description" content="Rokdeshwar Vehicle Rental Service — safe, comfortable, affordable cars for weddings, family trips, business tours and airport pickups in Pangra Shinde, Maharashtra.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap (grid + collapse only) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Site CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+
+    <a class="navbar-brand" href="#home">
+      <span class="brand-mark">R</span>
+      <span class="brand-text">Rokdeshwar<em>Rental</em></span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#vehicles">Fleet</a></li>
+        <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Book a ride</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home">
+  <div class="road-line" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow">Pangra Shinde · Maharashtra</p>
+    <h1>Every good trip<br>starts with the<br>right ride.</h1>
+    <p class="lead">Weddings, family trips, business tours and airport pickups —
+      one call books the vehicle, the driver and the peace of mind.</p>
+    <div class="hero-actions">
+      <a href="#vehicles" class="btn btn-marigold">See the fleet</a>
+      <a href="tel:+919765331445" class="btn btn-outline-light">Call +91 97653 31445</a>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-5">
+  <div class="container">
+
+    <p class="eyebrow eyebrow-dark">Since day one</p>
+    <h2>Built on trust, not just kilometers.</h2>
+
+    <div class="about-grid">
+      <p class="about-copy">
+        Rokdeshwar Vehicle Rental Service has been carrying families, wedding parties
+        and business travellers across Maharashtra's highways and village roads alike.
+        Every vehicle is checked before it leaves the yard, every driver knows the
+        route, and every trip is priced the same way it was quoted — no surprises
+        at drop-off.
+      </p>
+
+      <ul class="use-tags">
+        <li>Weddings</li>
+        <li>Family trips</li>
+        <li>Business tours</li>
+        <li>Airport pickup</li>
+        <li>Long journeys</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- Vehicles -->
+<section id="vehicles" class="py-5">
+  <div class="container">
+
+    <p class="eyebrow eyebrow-dark">The fleet</p>
+    <h2>Pick your vehicle</h2>
+
+    <div class="row g-4 mt-2">
+
+      <!-- Bolero -->
+      <div class="col-md-6">
+        <div class="ticket-card">
+          <div class="ticket-media">
+            <img src="C.png" alt="Bolero SUV rental vehicle" loading="lazy"
+                 onerror="this.parentElement.classList.add('img-fallback')">
+          </div>
+          <div class="ticket-tear" aria-hidden="true"></div>
+          <div class="ticket-body">
+            <div class="ticket-top">
+              <h3>Bolero</h3>
+              <span class="ticket-price"> Price:depend on destination</span>
+            </div>
+            <p>Powerful SUV built for village roads and long-distance travel.</p>
+            <a href="#contact" class="btn btn-outline-dark w-100" data-vehicle="Bolero">Book this vehicle</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Booking -->
+<section id="contact" class="py-5">
+  <div class="container">
+
+    <p class="eyebrow eyebrow-dark">Reserve your ride</p>
+    <h2>Book your vehicle</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+
+        <form id="bookingForm" class="booking-form" novalidate>
+
+          <div class="form-row">
+            <label for="name">Your name</label>
+            <input type="text" id="name" class="form-control" placeholder="e.g. Suresh Patil" required>
+          </div>
+
+          <div class="form-row">
+            <label for="mobile">Mobile number</label>
+            <input type="tel" id="mobile" class="form-control" placeholder="10-digit mobile number" required>
+          </div>
+
+          <div class="form-row">
+            <label for="vehicle">Vehicle</label>
+            <select id="vehicle" class="form-select">
+              <option value="">Select a vehicle</option>
+              <option>Ertiga</option>
+              <option>Bolero</option>
+            </select>
+          </div>
+
+          <div class="form-row form-row-split">
+            <div>
+              <label for="pickup">Pickup date</label>
+              <input type="date" id="pickup" class="form-control">
+            </div>
+            <div>
+              <label for="return">Return date</label>
+              <input type="date" id="return" class="form-control">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Trip details</label>
+            <textarea id="message" class="form-control" rows="4" placeholder="Where are you headed, and anything else we should know?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-marigold w-100" id="submitBtn">Submit booking</button>
+          <p class="form-note">We'll call you back to confirm within the day.</p>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+      <div>
+        <span class="brand-text footer-brand">Rokdeshwar<em>Rental</em></span>
+        <p class="footer-tag">Safe · Comfortable · Affordable</p>
+      </div>
+
+      <div class="footer-contact">
+        <p>Owner: Bhagwat Shinde</p>
+        <p>📞 <a href="tel:+919765331445">+91 97653 31445</a></p>
+        <p>📧 <a href="mailto:sbhagvat888@gmail.com">sbhagvat888@gmail.com</a></p>
+        <p>📍 Pangra Shinde, Maharashtra</p>
+      </div>
+    </div>
+
+    <hr>
+    <p class="footer-bottom">© <span id="year"></span> Rokdeshwar Vehicle Rental Service</p>
+
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="Scroll to top" onclick="topFunction()">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
